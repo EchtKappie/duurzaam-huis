@@ -12,7 +12,7 @@ I would say that the incandescent bulb is the brightest because it is very old a
 **Calculate for every lamp: light per watt = lux ÷ W.**
 For LED 1 = 334 ÷ 5 = 66.8
 
-For LED 2 = 589 ÷ 9.5 62
+For LED 2 = 589 ÷ 9.5 = 62
 
 ### Make your energy label
 
