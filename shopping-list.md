@@ -1,14 +1,11 @@
 # Shopping list
 
-| Thing | Price | Link |
+| Materiaal | Aantal | Prijs |
 | :--- | :--- | :--- |
-| Filament | x | x |
-| Cardboard | Free | [Albert Heijn](https://ah.nl) |
-| Wood | x | x |
-| Nep mos | 0,80 | [Action](https://www.action.com/nl-nl/p/3008176/decoratief-mos) |
-| Tandenstokers | x | x |
-| Cotton | x | x |
-| Wallpaper | x | Printer |
-| LED's | x | x |
+| Warm witte LED fairy lights | 1 | €0,87 |
+| AA-batterijen | 1 pakje (4 stuks) | €0,99 |
+| Nep mos / artificial moss | 1 pak | €4,55 |
+| Mini nepplantjes | 2 | €2,58 |
+| **Totaal** | | **€10,99** |
 
-**Sources**: [https://google.com](Google)
+*Prijzen opgezocht met AI, ik weet niet zeker of het precies evenveel kost*
